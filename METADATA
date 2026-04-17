@@ -4,11 +4,12 @@ third_party {
     type: HOMEPAGE
     value: "http://www.mirbsd.org/mksh"
   }
-  url {
-    type: ARCHIVE
-    value: "http://www.mirbsd.org/MirOS/dist/mir/mksh/mksh-R59c.tgz"
+  identifier {
+    type: "Git"
+    value: "https://github.com/MirBSD/mksh.git"
+    version: "8b6f1b53521283f667b0b7644899feaddaf08d71"
+    closest_version: "mksh-R59c"
   }
-  version: "mksh-R59c"
   license_type: NOTICE
   last_upgrade_date {
     year: 2023
