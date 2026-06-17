@@ -314,6 +314,7 @@ cc_binary {
     defaults: ["mksh_defaults"],
     vendor_ramdisk_available: true,
     host_supported: true,
+    ota_recovery_ramdisk_available: true,
 }
 
 cc_binary {
